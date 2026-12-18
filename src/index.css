@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  /* strawberry milk → butter → apricot → midnight cocoa */
+  --blush: #ffe6ec;
+  --straw: #ffc7d6;
+  --butter: #ffecab;
+  --butter-2: #ffdd85;
+  --apricot: #ffd5c2;
+  --coral: #ffb8a5;
+  --night: #24101a;
+  --night-2: #3a1a28;
+  --cocoa: #2a1410;
+  --berry: #c21b55;
+  --gold: #f2c35b;
+  --cream: #fff7ee;
+}
+
+html { scroll-behavior: auto; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: var(--cocoa);
+  background: var(--night);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
